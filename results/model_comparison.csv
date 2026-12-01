@@ -1,0 +1,11 @@
+rank,model,roc_auc,average_precision,balanced_accuracy_pct,sensitivity_pct,specificity_pct,precision_pct,accuracy_pct
+1,Gradient Boosting,0.775,0.378,71.6,68.2,74.9,24.8,74.2
+2,Random Forest,0.774,0.383,70.8,68.5,73.0,23.6,72.5
+3,AdaBoost,0.770,0.372,71.3,65.2,77.3,25.9,76.0
+4,Extra Trees,0.752,0.366,70.7,62.3,79.0,26.5,77.2
+5,Logistic Regression,0.748,0.370,70.2,60.8,79.5,26.5,77.5
+6,K-Nearest Neighbors,0.748,0.379,69.8,66.2,73.5,23.2,72.7
+7,LDA,0.744,0.341,70.4,61.7,79.0,26.3,77.2
+8,Gaussian Naive Bayes,0.736,0.367,70.3,59.9,80.6,27.3,78.4
+9,Decision Tree,0.732,0.317,68.9,65.1,72.7,22.4,71.9
+10,"SVM (RBF, Nyström)",0.724,0.338,70.0,61.5,78.4,25.7,76.6

@@ -1,0 +1,13 @@
+# Direct dependency pins verified on Windows with Python 3.11.9.
+# These three versions also appear in six archived notebook runs.
+mne==1.13.2
+scikit-learn==1.9.1
+imbalanced-learn==0.14.2
+
+# Historical versions were unrecorded. These pins come from the publication smoke test.
+numpy==2.4.6
+scipy==1.17.1
+pandas==3.1.2
+matplotlib==3.11.2
+seaborn==0.13.2
+ipykernel==7.4.0
