@@ -1,0 +1,57 @@
+# Raw data and BIDS sidecars
+/data/
+/datasets/
+/raw/
+/raw_data/
+/ds004100*/
+sub-*/
+*.[eE][dD][fF]
+*.[eE][dD][fF].gz
+participants.tsv
+participants.json
+*_channels.tsv
+*_events.tsv
+*_electrodes.tsv
+*_ieeg.json
+*.xlsx
+
+# Generated features, predictions and other row-level artifacts
+outputs*/
+*.csv
+!/results/model_comparison.csv
+*.tsv
+*.parquet
+
+# Python, notebook and editor artifacts
+.venv*/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.pytest_cache/
+.vscode/
+.idea/
+
+# Credentials and local configuration
+.env
+.env.*
+.aws/
+credentials
+credentials.*
+secrets/
+secrets.*
+*.pem
+*.key
+*.pfx
+id_rsa*
+id_ed25519*
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.swp
+~$*
+.DS_Store
+Thumbs.db
